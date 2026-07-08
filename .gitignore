@@ -8,3 +8,4 @@ __pycache__/
 .venv/
 .miko_version
 .env
+*txt

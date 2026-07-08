@@ -31,7 +31,7 @@ def start():
         try:
             response = requests.get("https://www.google.com/", timeout=5)
             if response.status_code == 200:
-                result = Label(root, text="Perfect! An internet connection has been recognized", font=("Lato", 20), fg="white", bg="#000000")
+                result = Label(root, text="Perfect! An internet connection has been recognized.", font=("Lato", 20), fg="white", bg="#000000")
                 result.place(x=540, y=250, anchor="center")
             else:
                 result = Label(root, text=f"⚠️ Status code: {response.status_code}", font=("Lato", 20), fg="white", bg="#000000")

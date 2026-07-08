@@ -16,7 +16,7 @@ ACCENT  = "#000000"
 
 MODULES = [
     "cv2", "PIL", "requests", "numpy", "deepface",
-     "edge-tts", "whisper", "pyaudio", "sounddevice", "groq", "dotenv",
+     "edge-tts", "whisper", "pyaudio", "sounddevice", "groq", "dotenv", "tf-keras",
 ]
 
 PIP_NAMES = {
@@ -30,7 +30,8 @@ PIP_NAMES = {
     "sounddevice": "sounddevice",
     "groq": "groq",
     "dotenv": "python-dotenv",
-    "edge-tts": "edge"
+    "edge-tts": "edge",
+    "tf-keras": "tf-keras",
 }
 
 class LoadingWindow:
@@ -143,7 +144,7 @@ class LoadingWindow:
                     return
                 client = Groq(api_key=api_key)
                 client.chat.completions.create(
-                    model="llama-3.3-70b-versatile",
+                    model="llama-3.3-70b-versatile", 
                     messages=[{"role": "user", "content": "ping"}],
                     max_tokens=1
                 )

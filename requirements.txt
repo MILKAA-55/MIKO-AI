@@ -11,3 +11,5 @@ python-dotenv
 psutil
 unidic
 edge-tts
+tf-keras
+customtkinter

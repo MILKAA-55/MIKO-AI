@@ -5,7 +5,7 @@ import cv2
 import tkinter as tk
 from PIL import Image, ImageTk
 import threading
-from LLM.llm import LLM
+from LLm.llm import LLM
 from stt_tts.stt_tts import record_until_silence, transcribe, tts, play_audio
 from face.face_detection import start_face_detection
 
@@ -15,9 +15,9 @@ face_thread.daemon = True
 face_thread.start()
 
 videos = [
-    "video/Miko-Ai.mp4",
-    "video/Miko-Ai-Thinking.mp4",
-    "video/Miko-Ai-Speak.mp4"
+    "assets/video/Miko-Ai.mp4",
+    "assets/video/Miko-Ai-Thinking.mp4",
+    "assets/video/Miko-Ai-Speak.mp4"
 ]
 
 index = 0
