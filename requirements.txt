@@ -13,3 +13,4 @@ unidic
 edge-tts
 tf-keras
 customtkinter
+keyboard

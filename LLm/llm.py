@@ -26,7 +26,7 @@ class LLM:
     def generate_response(self, prompt, **kwargs):
         self.historique.append({"role": "user", "content": prompt})
         response = self.client.chat.completions.create(
-            model="llama-3.3-70b-versatile",
+            model="openai/gpt-oss-120b",
             messages=self.historique,
             max_tokens=150
         )
